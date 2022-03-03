@@ -1,1 +1,1 @@
-Welcome to the EVM-Book wiki!
+There is nothing to see here, but since you went through all the trouble to get here, check out [this cool site](https://ncase.me/trust/).
